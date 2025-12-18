@@ -8,7 +8,7 @@ und bewussten Umgang mit digitalen Räumen.
 
 ---
 
-Über das Projekt
+## Über das Projekt
 
 Calma Café ist **kein reales Café**, sondern ein gestalterisches Konzept.
 Die Seite dient als Rahmen, um zu zeigen, wie digitale Produkte wirken können,
@@ -19,7 +19,7 @@ sondern auf Klarheit, Struktur und Atmosphäre.
 
 ---
 
-Konzept
+## Konzept
 
 - ruhige, natürliche Bildsprache  
 - reduzierte Farbpalette  
@@ -48,7 +48,7 @@ Besonderheiten:
 
 ---
 
-Screenshots
+## Screenshots
 
 **Struktur & Inhalte (Desktop):**
 
