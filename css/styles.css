@@ -1,0 +1,338 @@
+/* =========================
+   ROOT – DESIGN SYSTEM
+========================= */
+
+:root {
+    /* Backgrounds */
+    --bg-main: #f6f4ef;
+    --bg-soft: #eef3f0;
+
+    /* Accent */
+    --green-dark: #3f6b5a;
+    --sage: #9db8a0;
+    --accent-sand: #d8cfc4;
+
+    /* Text */
+    --text-main: #2f2f2f;
+    --text-soft: #6b6b6b;
+
+    /* Utility */
+    --white-soft: #ffffff;
+}
+
+/* =========================
+   GLOBAL RESET & BASE
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1, h2, h3 {
+    margin: 0 0 1rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+p {
+    margin: 0 0 1.5rem;
+    color: var(--text-soft);
+    max-width: 700px;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+section {
+    padding: 5rem 2rem;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* =========================
+   HEADER & NAVIGATION
+========================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--white-soft);
+}
+
+.nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--text-main);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    position: relative;
+}
+
+.nav-links a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background-color: var(--green-dark);
+}
+
+/* =========================
+   BURGER MENU
+========================= */
+
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--green-dark);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.burger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary {
+    display: inline-block;
+    padding: 0.75rem 1.8rem;
+    background-color: var(--green-dark);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--sage);
+    transform: translateY(-1px);
+}
+
+/* =========================
+   FADE-IN ANIMATION
+========================= */
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-soft);
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url("../assets/images/hero.jpeg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.85);
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero-overlay h1 {
+    font-size: 3rem;
+}
+
+.hero-overlay p {
+    margin: 1rem auto 2.5rem;
+    color: var(--bg-soft);
+}
+
+/* =========================
+   WORK SECTION
+========================= */
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+}
+
+.work-item h3 {
+    margin-bottom: 0.5rem;
+}
+
+.work-item p {
+    margin: 0;
+}
+
+.image-break {
+    padding: 0;
+}
+
+.image-break img {
+    width: 100%;
+    height: 60vh;
+    object-fit: scale-down;
+    display: block;
+}
+
+/* =========================
+   MENU SECTION
+========================= */
+
+#menu {
+    padding: 6rem 1.5rem;
+}
+
+.section-intro {
+    max-width: 640px;
+    margin-top: 1rem;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.menu-card {
+    padding: 2rem;
+    border-radius: 12px;
+    background-color: var(--bg-soft);
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    background-color: var(--bg-soft);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background-color: var(--bg-main);
+    border-top: 1px solid var(--accent-sand);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: var(--text-soft);
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 2rem;
+        background-color: var(--white-soft);
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+    }
+
+    .nav-links.active {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+}
