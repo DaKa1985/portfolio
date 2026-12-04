@@ -37,6 +37,7 @@ und ist jetzt der Stil meiner Portfolio-Seite.
 | Projekt | Kurzbeschreibung | Technik |
 | --- | --- | --- |
 | [SafetyVault](https://github.com/DaKa1985/SafetyVault) | Notfallvorsorge: Checklisten, Vorräte, verschlüsselter Dokumenten-Tresor | C#/.NET 10, WPF, ASP.NET Core, EF Core, Docker |
+| [MVU-Anmeldeformular](https://github.com/DaKa1985/mvu-anmeldeformular) | Teamprojekt: vierseitiges Formular nach Model-View-Update, 57 Tests | TypeScript, Vite, Vitest |
 | [HelpDeskApp](https://github.com/DaKa1985/HelpDeskApp) | Ticketsystem mit Benutzerverwaltung und PDF-Bericht | C#, WPF/MVVM, Entity Framework 6 |
 | Diese Seite | Responsive Portfolio ohne Framework | HTML, CSS, JavaScript |
 
