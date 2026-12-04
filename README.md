@@ -1,143 +1,59 @@
-# Calma Café
+# Portfolio – David Kallweit
 
 🔗 **Live ansehen:** https://daka1985.github.io/calma-cafe/
 
-Ein konzeptionelles Frontend-Projekt mit Fokus auf ruhige Gestaltung,
-klare Struktur und bewussten Umgang mit digitalen Räumen.
+Meine persönliche Portfolio-Seite: wer ich bin, wie ich arbeite und welche Projekte ich
+umgesetzt habe. Ich mache eine Umschulung zum Fachinformatiker für Anwendungsentwicklung
+(Abschluss voraussichtlich Mitte 2027).
 
-*A conceptual frontend project focused on calm design, clear structure
-and a mindful approach to digital spaces.*
+*My personal portfolio site: who I am, how I work and the projects I have built.*
 
-![Hero View](screenshots/hero-desktop.jpg)
-
----
-
-## 🇩🇪 Über das Projekt
-
-Calma Café ist **kein reales Café**, sondern ein gestalterisches Konzept.
-Die Seite dient als Rahmen, um zu zeigen, wie digitale Produkte wirken können,
-wenn Gestaltung reduziert, bewusst und funktional eingesetzt wird.
-
-Der Fokus liegt nicht auf Effekten oder Lautstärke,
-sondern auf Klarheit, Struktur und Atmosphäre.
+![Startseite](screenshots/hero-desktop.jpg)
 
 ---
 
-## 🇩🇪 Konzept
+## Über die Seite
 
-- ruhige, natürliche Bildsprache  
-- reduzierte Farbpalette  
-- klare Typografie  
-- strukturierter Seitenaufbau  
-- dezente Animationen zur Unterstützung der Orientierung  
-
-Gestaltung wird hier nicht als Selbstzweck verstanden,
-sondern als Mittel, um Fokus und Verständlichkeit zu fördern.
-
----
-
-## 🇩🇪 Umsetzung & Technik
-
-Das Projekt ist als **Single-Page-Anwendung** umgesetzt
-und bewusst schlank gehalten.
+Die Seite ist bewusst schlank gehalten und kommt ohne Framework aus. Das ruhige Design
+mit natürlicher Farbpalette entstand ursprünglich als Gestaltungskonzept „Calma Café“
+und ist jetzt der Stil meiner Portfolio-Seite.
 
 **Technologien:**
-- HTML5 (semantische Struktur)
-- CSS3 (Design-System mit CSS-Variablen)
-- JavaScript (Intersection Observer, Navigation, Mobile Menu)
+- HTML5 (semantische Struktur, Sprunglink zum Inhalt)
+- CSS3 (Design-System mit CSS-Variablen, Grid und Flexbox, responsiv)
+- JavaScript (Intersection Observer, Navigation, Burger-Menü)
 
-Besonderheiten:
-- Scroll-basierte Fade-In-Animationen
-- Responsive Navigation mit Burger-Menü
-- klare Trennung von Struktur, Design und Logik
-
----
-
-## 🇩🇪 Screenshots
-
-**Struktur & Inhalte (Desktop):**
-
-![Content View](screenshots/content-desktop.jpg)
-
-**Mobile Ansicht (Navigation geöffnet):**
-
-![Mobile View](screenshots/mobile-menu.jpg)
+**Besonderheiten:**
+- Einblende-Animationen beim Scrollen, abgeschaltet bei „Bewegung reduzieren“ (`prefers-reduced-motion`)
+- Aktiver Menüpunkt folgt dem Abschnitt in der Bildschirmmitte
+- Burger-Menü mit `aria-expanded`, schließt per Klick oder Escape-Taste
+- Keine externen Schriften, kein Tracking, keine Cookies
+- Klare Trennung von Struktur, Design und Logik
 
 ---
 
-## 🇩🇪 Ziel des Projekts
+## Projekte auf der Seite
 
-Ziel war es, ein ruhiges, konsistentes Frontend-Projekt zu entwickeln,
-das Gestaltung, Struktur und Technik in Einklang bringt.
-
-Das Projekt dient als **Portfolio-Beispiel**
-und ist bewusst abgeschlossen.
-
----
-
-## 🇩🇪 Status
-
-✔️ Abgeschlossen  
-✔️ Portfolio-Projekt  
-✔️ Fokus auf Klarheit & Wartbarkeit  
+| Projekt | Kurzbeschreibung | Technik |
+| --- | --- | --- |
+| [SafetyVault](https://github.com/DaKa1985/SafetyVault) | Notfallvorsorge: Checklisten, Vorräte, verschlüsselter Dokumenten-Tresor | C#/.NET 10, WPF, ASP.NET Core, EF Core, Docker |
+| [HelpDeskApp](https://github.com/DaKa1985/HelpDeskApp) | Ticketsystem mit Benutzerverwaltung und PDF-Bericht | C#, WPF/MVVM, Entity Framework 6 |
+| Diese Seite | Responsive Portfolio ohne Framework | HTML, CSS, JavaScript |
 
 ---
 
----
+## Screenshots
 
-## 🇬🇧 About this project
+**Projekte (Desktop):**
 
-Calma Café is **not a real café**, but a conceptual design project.
-It serves as a framework to demonstrate how digital products can feel
-when design is applied in a calm, intentional and functional way.
+![Projekte](screenshots/projects-desktop.jpg)
 
-The focus is not on visual noise or heavy effects,
-but on clarity, structure and atmosphere.
+**Smartphone (Menü geöffnet):**
 
----
-
-## 🇬🇧 Concept
-
-- calm, natural visual language  
-- reduced color palette  
-- clear typography  
-- structured page layout  
-- subtle animations to support orientation  
-
-Design is used as a tool to enhance focus and readability,
-not as an end in itself.
+![Mobile Ansicht](screenshots/mobile-menu.jpg)
 
 ---
 
-## 🇬🇧 Implementation & Tech
+## Lokal ansehen
 
-The project is built as a **single-page application**
-and intentionally kept lightweight.
-
-**Technologies used:**
-- HTML5 (semantic structure)
-- CSS3 (design system using CSS variables)
-- JavaScript (Intersection Observer, navigation, mobile menu)
-
-Highlights:
-- scroll-based fade-in animations
-- responsive navigation
-- clear separation of structure, design and logic
-
----
-
-## 🇬🇧 Goal
-
-The goal was to create a calm and consistent frontend project
-that balances design, structure and technical clarity.
-
-This project serves as a **portfolio example**
-and is intentionally finished.
-
----
-
-## 🇬🇧 Status
-
-✔️ Completed  
-✔️ Portfolio project  
-✔️ Focus on clarity & maintainability
+Repository klonen und `index.html` im Browser öffnen – es wird kein Build-Schritt benötigt.

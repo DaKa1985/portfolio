@@ -3,79 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calma Café – Konzeptionelles Gestaltungsprojekt</title>
+    <title>David Kallweit – Anwendungsentwicklung</title>
+    <meta name="description" content="Portfolio von David Kallweit, Fachinformatiker für Anwendungsentwicklung in Umschulung: Projekte mit C#/.NET, WPF, ASP.NET Core, Java und Webtechnologien.">
 
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
 <header class="header">
-    <nav class="nav">
-        <div class="logo">Calma Café</div>
+    <nav class="nav" aria-label="Hauptnavigation">
+        <a class="logo" href="#home">David Kallweit</a>
 
         <button class="burger"
                 aria-label="Menü öffnen"
-                aria-expanded="false">
+                aria-expanded="false"
+                aria-controls="nav-links">
             <span></span>
             <span></span>
             <span></span>
         </button>
 
-        <ul class="nav-links">
+        <ul class="nav-links" id="nav-links">
             <li><a href="#home">Start</a></li>
-            <li><a href="#about">Über uns</a></li>
-            <li><a href="#menu">Leistungen</a></li>
+            <li><a href="#about">Über mich</a></li>
+            <li><a href="#projects">Projekte</a></li>
             <li><a href="#contact">Kontakt</a></li>
         </ul>
     </nav>
 </header>
 
-<main>
+<main id="main">
 
     <!-- HERO -->
     <section id="home" class="hero">
         <div class="hero-bg"></div>
 
         <div class="hero-overlay fade-in">
-            <h1>Ein Ort zum Durchatmen</h1>
+            <p class="eyebrow">Fachinformatiker für Anwendungsentwicklung · in Umschulung</p>
+            <h1>David Kallweit</h1>
             <p class="hero-text">
-                Zwischen Grün, Licht und leisen Momenten.
+                Ich entwickle Software, die klar aufgebaut ist und sich verständlich
+                bedienen lässt – mit C#/.NET, Java und einem Blick für Gestaltung.
             </p>
-            <a href="#about" class="btn-primary">Mehr erfahren</a>
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">Projekte ansehen</a>
+                <a href="https://github.com/DaKa1985" class="btn-secondary">GitHub</a>
+            </div>
         </div>
     </section>
 
-    <!-- ABOUT -->
+    <!-- ÜBER MICH -->
     <section id="about" class="fade-in">
-        <div class="container">
-            <h2>Arbeit mit Fokus und Klarheit</h2>
+        <div class="container about-grid">
+            <div>
+                <h2>Mein Weg in die IT</h2>
 
-            <p>
-                Diese Seite steht für einen bewussten Umgang mit Arbeit, Technik und Zeit.
-                Nicht als Gegenentwurf zur Leistung, sondern als Voraussetzung für
-                nachhaltige Ergebnisse und saubere Lösungen.
-            </p>
+                <p>
+                    Bevor ich in die Softwareentwicklung gewechselt bin, habe ich viele Jahre
+                    in der Medizinprodukteaufbereitung gearbeitet, die meiste Zeit in
+                    Leitungsfunktionen – zuletzt als Bereichsleitung, davor als Fachleitung
+                    für Teams mit bis zu 70 Mitarbeitenden. Dazwischen war ich Trainer und
+                    Produktmanager in der Medizintechnik und habe Schulungen konzipiert und gehalten.
+                </p>
 
-            <p>
-                Ich arbeite strukturiert, zuverlässig und mit dem Anspruch, Komplexität zu
-                reduzieren statt neue zu schaffen. Gute Software entsteht dort, wo
-                Klarheit, Konzentration und Kommunikation zusammenkommen.
-            </p>
+                <p>
+                    Seit Februar 2025 mache ich die Umschulung zum Fachinformatiker für
+                    Anwendungsentwicklung; der Abschluss ist für Mitte 2027 geplant. Am liebsten
+                    arbeite ich mit C# und .NET. Im Praktikum habe ich mir zusätzlich Java,
+                    Spring Boot und Apache Camel erarbeitet und damit Schnittstellen zwischen
+                    IT-Systemen umgesetzt.
+                </p>
+
+                <p>
+                    Was ich mitbringe: Erfahrung darin, Abläufe zu strukturieren, Menschen
+                    anzuleiten und Komplexes verständlich zu erklären. Und eine Ausbildung als
+                    Gestaltungstechnischer Assistent – daher mein Blick für ruhige, klare Oberflächen.
+                </p>
+            </div>
+
+            <aside class="skills" aria-label="Kenntnisse">
+                <h3>Sprachen</h3>
+                <ul class="tags">
+                    <li>C#</li><li>Java</li><li>SQL</li><li>HTML &amp; CSS</li><li>JavaScript</li>
+                </ul>
+
+                <h3>Frameworks</h3>
+                <ul class="tags">
+                    <li>.NET</li><li>WPF / MVVM</li><li>ASP.NET Core</li><li>Entity Framework</li>
+                    <li>Spring Boot</li><li>Apache Camel</li>
+                </ul>
+
+                <h3>Werkzeuge</h3>
+                <ul class="tags">
+                    <li>Git &amp; GitHub</li><li>Docker</li><li>SQL Server</li><li>Visual Studio</li>
+                    <li>xUnit / JUnit</li>
+                </ul>
+            </aside>
         </div>
     </section>
 
-    <!-- KONZEPT -->
-    <section class="fade-in">
+    <!-- ARBEITSWEISE -->
+    <section class="fade-in section-soft">
         <div class="container">
-            <h2>Wie Calma Café gedacht ist</h2>
+            <h2>Wie ich arbeite</h2>
 
             <div class="work-grid">
                 <div class="work-item">
                     <h3>Strukturiert</h3>
                     <p>
-                        Klare Strukturen, verständlicher Code und nachvollziehbare Entscheidungen.
-                        Ziel ist immer Wartbarkeit und ein sauberes Ergebnis.
+                        Klare Strukturen, verständlicher Code und nachvollziehbare
+                        Entscheidungen. Ziel ist immer ein wartbares, sauberes Ergebnis.
                     </p>
                 </div>
 
@@ -83,92 +123,107 @@
                     <h3>Kommunikativ</h3>
                     <p>
                         Gute Lösungen entstehen im Austausch. Transparenz, klare Absprachen
-                        und Zusammenarbeit auf Augenhöhe sind zentral.
+                        und Zusammenarbeit auf Augenhöhe sind mir wichtig.
                     </p>
                 </div>
 
                 <div class="work-item">
-                    <h3>Nachhaltig</h3>
+                    <h3>Sicherheitsbewusst</h3>
                     <p>
-                        Lieber eine durchdachte Lösung als viele schnelle.
-                        Qualität und Fokus stehen vor Aktionismus.
+                        Keine Geheimnisse im Code, Zugriff nur auf eigene Daten, Kennwörter
+                        nur als Hash. Sicherheit denke ich von Anfang an mit.
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ERKLÄRUNG -->
-    <section class="fade-in">
+    <!-- PROJEKTE -->
+    <section id="projects" class="fade-in">
         <div class="container">
-            <h2>Worum es hier geht</h2>
-
-            <p>
-                Calma Café ist kein reales Café, sondern ein konzeptionelles Projekt.
-                Es dient als Rahmen, um Gestaltung, Struktur und Atmosphäre zusammenzubringen.
-            </p>
-
-            <p>
-                Die Seite zeigt, wie digitale Produkte wirken können, wenn Gestaltung
-                bewusst eingesetzt wird – ruhig, reduziert und funktional.
-            </p>
-        </div>
-    </section>
-
-    <!-- IMAGE BREAK 
-    <section class="image-break fade-in" aria-hidden="true">
-        <img src="assets/images/atmosphere-1.jpeg" alt="Ruhige, natürliche Atmosphäre">
-    </section>
-    -->
-    <!-- LEISTUNGEN -->
-    <section id="menu" class="fade-in">
-        <div class="container">
-            <h2>Was ich anbiete</h2>
+            <h2>Projekte</h2>
             <p class="section-intro">
-                Klare Leistungen, sauber umgesetzt – ohne unnötige Komplexität.
+                Eine Auswahl meiner Projekte. Der Code liegt jeweils offen auf GitHub.
             </p>
 
-            <div class="menu-grid">
-                <div class="menu-card">
-                    <h3>Webseiten & Interfaces</h3>
-                    <p>
-                        Responsive Webseiten mit Fokus auf Struktur,
-                        Lesbarkeit und ruhige Gestaltung.
-                    </p>
+            <article class="project-featured">
+                <div class="project-media">
+                    <img src="assets/projects/safetyvault-vorraete.png"
+                         alt="SafetyVault: Vorratsliste mit Mindesthaltbarkeit und farbiger Ampel"
+                         width="982" height="437" loading="lazy">
                 </div>
 
-                <div class="menu-card">
-                    <h3>Anwendungslogik</h3>
+                <div class="project-body">
+                    <p class="project-status">In Arbeit</p>
+                    <h3>SafetyVault</h3>
                     <p>
-                        Sauber strukturierter Code, verständliche Logik
-                        und wartbare Lösungen.
+                        Eine App für die Notfallvorsorge: Checklisten für den Notfallrucksack,
+                        Vorräte mit Haltbarkeits-Ampel und ein verschlüsselter Tresor für
+                        wichtige Dokumente.
                     </p>
+                    <ul class="project-points">
+                        <li>WPF-Desktop-App (MVVM) und ASP.NET Core Web API</li>
+                        <li>Anmeldung per JWT, jeder Benutzer sieht nur seine eigenen Daten</li>
+                        <li>Dokumente mit AES-256-GCM verschlüsselt im Blob Storage</li>
+                        <li>SQL Server im Docker-Container, Unit-Tests mit xUnit</li>
+                    </ul>
+                    <ul class="tags">
+                        <li>C# / .NET 10</li><li>WPF</li><li>ASP.NET Core</li><li>EF Core</li>
+                        <li>Docker</li><li>xUnit</li>
+                    </ul>
+                    <a href="https://github.com/DaKa1985/SafetyVault" class="text-link">Code auf GitHub</a>
                 </div>
+            </article>
 
-                <div class="menu-card">
-                    <h3>Daten & Struktur</h3>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>HelpDeskApp</h3>
                     <p>
-                        Sinnvolle Datenmodelle, klare Abläufe
-                        und nachvollziehbare Prozesse.
+                        Ein Ticketsystem als WPF-Desktop-App mit Benutzerverwaltung, Vorlagen
+                        und Tagesbericht als PDF. Entstanden als Lernprojekt zu den
+                        Erzeugungsmustern (Singleton, Factory Method, Builder, Prototype).
                     </p>
-                </div>
+                    <ul class="tags">
+                        <li>C#</li><li>WPF / MVVM</li><li>Entity Framework 6</li><li>SQL Server</li>
+                    </ul>
+                    <a href="https://github.com/DaKa1985/HelpDeskApp" class="text-link">Code auf GitHub</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Diese Website</h3>
+                    <p>
+                        Responsive Portfolio-Seite ohne Framework: Design-System mit
+                        CSS-Variablen, Scroll-Animationen per Intersection Observer und ein
+                        barrierearmes Menü für das Smartphone.
+                    </p>
+                    <ul class="tags">
+                        <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                    </ul>
+                    <a href="https://github.com/DaKa1985/calma-cafe" class="text-link">Code auf GitHub</a>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- CONTACT -->
+    <!-- KONTAKT -->
     <section id="contact" class="fade-in">
         <div class="container">
             <h2>Kontakt</h2>
 
             <p>
-                Calma Café ist ein konzeptionelles Gestaltungsprojekt.
-                Es dient als Beispiel für ruhige Gestaltung und klare digitale Strukturen.
+                Ich freue mich über Nachrichten zu Praktikum, Projekten oder einfach
+                zum fachlichen Austausch.
             </p>
 
-            <p>
-                Diese Seite versteht sich als Inspiration und Präsentation
-                eines bewussten gestalterischen Ansatzes.
+            <div class="contact-actions">
+                <a href="https://github.com/DaKa1985" class="btn-primary">GitHub-Profil</a>
+                <!-- Weitere Kontaktwege hier ergänzen, z. B.:
+                <a href="https://www.linkedin.com/in/DEIN-PROFIL" class="btn-secondary">LinkedIn</a>
+                -->
+            </div>
+
+            <p class="small">
+                Weitere Kontaktdaten finden Sie in meinen Bewerbungsunterlagen.
             </p>
         </div>
     </section>
@@ -177,8 +232,8 @@
 
 <footer class="footer">
     <div class="container footer-content">
-        <p>Calma Café — konzeptionelles Gestaltungsprojekt</p>
-        <p>© 2025</p>
+        <p>© 2026 David Kallweit</p>
+        <p>Gestaltet und entwickelt mit HTML, CSS und JavaScript · Titelbild KI-generiert</p>
     </div>
 </footer>
 

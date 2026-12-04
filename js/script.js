@@ -1,71 +1,76 @@
-console.log("Calma Café läuft");
-
-document.addEventListener("DOMContentLoaded", function () {
-    const heroOverlay = document.querySelector(".hero-overlay");
-    heroOverlay.classList.add("visible");
+// Hero beim Laden sofort einblenden
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelector(".hero-overlay").classList.add("visible");
 });
 
+// Abschnitte beim Scrollen einblenden
 const fadeInObserver = new IntersectionObserver(
     entries => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add("visible");
+                fadeInObserver.unobserve(entry.target);
             }
         });
     },
-    { threshold: 0.2 }
+    { threshold: 0.15 }
 );
 
 document.querySelectorAll(".fade-in").forEach(section => {
     fadeInObserver.observe(section);
 });
 
+// Burger-Menü (Smartphone)
 const burger = document.querySelector(".burger");
 const navLinksContainer = document.querySelector(".nav-links");
 
+function setMenuOpen(isOpen) {
+    navLinksContainer.classList.toggle("active", isOpen);
+    burger.classList.toggle("active", isOpen);
+    burger.setAttribute("aria-expanded", String(isOpen));
+    burger.setAttribute("aria-label", isOpen ? "Menü schließen" : "Menü öffnen");
+}
+
 burger.addEventListener("click", () => {
-    const isOpen = navLinksContainer.classList.toggle("active");
-    burger.classList.toggle("active");
-    burger.setAttribute("aria-expanded", isOpen);
+    setMenuOpen(!navLinksContainer.classList.contains("active"));
 });
 
+// Menü mit Escape schließen
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        setMenuOpen(false);
+    }
+});
+
+// Aktiven Menüpunkt markieren
 const navItems = document.querySelectorAll(".nav-links a");
+
+function markActive(id) {
+    navItems.forEach(link => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
+    });
+}
 
 navItems.forEach(item => {
     item.addEventListener("click", () => {
-
-        // Active sofort setzen
-        navItems.forEach(link => link.classList.remove("active"));
-        item.classList.add("active");
-
-        // Mobile Menü schließen
-        navLinksContainer.classList.remove("active");
-        burger.classList.remove("active");
+        markActive(item.getAttribute("href").slice(1));
+        setMenuOpen(false);
     });
 });
 
-
-const sections = document.querySelectorAll("section");
-
+// Der Abschnitt in der Bildschirmmitte gilt als aktiv –
+// funktioniert auch bei langen Abschnitten auf dem Smartphone
 const navObserver = new IntersectionObserver(
     entries => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                const id = entry.target.getAttribute("id");
-
-                navItems.forEach(link => {
-                    link.classList.remove("active");
-
-                    if (link.getAttribute("href") === `#${id}`) {
-                        link.classList.add("active");
-                    }
-                });
+                markActive(entry.target.id);
             }
         });
     },
-    { threshold: 0.6 }
+    { rootMargin: "-45% 0px -50% 0px" }
 );
 
-sections.forEach(section => {
+document.querySelectorAll("section[id]").forEach(section => {
     navObserver.observe(section);
 });
